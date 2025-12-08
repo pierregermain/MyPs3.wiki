@@ -3,7 +3,9 @@ Welcome to the MyPs3 wiki!
 Guide (pero no uses los ficheros):
 https://www.psx-place.com/threads/tutorial-ps3hen-the-great-ps3-hen-all-in-one-guide.24369/
 
-Instalar OFW 4.92:
+# Hen Prep
+
+## Instalar OFW 4.92:
 
 0. Check no hen en el sistema
 1. reiniciar en recovery mode
@@ -12,7 +14,7 @@ Instalar OFW 4.92:
 
 ---
 
-Instalar HFW 4.92:
+## Instalar HFW 4.92:
 
 1. Instalar HFW 4.92 desde Recover Mode
 
