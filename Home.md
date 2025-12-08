@@ -12,7 +12,7 @@ Instalar OFW 4.92
 
 ---
 
-Instalar HFW 4.92 desde Recover Mode
+1. Instalar HFW 4.92 desde Recover Mode
 
 ---
 
