@@ -16,6 +16,12 @@ https://www.psx-place.com/threads/tutorial-ps3hen-the-great-ps3-hen-all-in-one-g
 
 ## Instalar HFW 4.92:
 
+# Install Hen
+
+La forma mas facil es online. Buscar método actual. Ejemplo:
+
+https://www.psx-place.com/threads/ps3hen-official-release-thread-homebrew-enabler-for-the-ps3.23955/
+
 1. Instalar HFW 4.92 desde Recover Mode
 
 ---
