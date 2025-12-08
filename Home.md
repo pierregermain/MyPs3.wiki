@@ -1,4 +1,4 @@
-#n Welcome to the MyPs3 hen wiki!
+# Welcome to the MyPs3 hen wiki!
 
 Guide (pero no uses los ficheros):
 https://www.psx-place.com/threads/tutorial-ps3hen-the-great-ps3-hen-all-in-one-guide.24369/
