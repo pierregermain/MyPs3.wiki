@@ -32,7 +32,8 @@ Select + Start te da la IP
 
 Mete por ftp a /dev_hdd0/packages/  tus apps.
 
->>> Mete bucanero / apollo
+> Mete bucanero / apollo
+> Activa PS3
 
 
 
