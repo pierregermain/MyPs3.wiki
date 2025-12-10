@@ -37,6 +37,10 @@ Mete por ftp a /dev_hdd0/packages/  tus apps.
 
 > Reinicia dos veces
 
+```
+/dev_hdd0/home/000000XX/exdata/ (*.rif)
+USB licenses	/dev_usb00x/exdata/ (*.rap)
+```
 
 
 
