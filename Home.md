@@ -35,7 +35,7 @@ Mete por ftp a /dev_hdd0/packages/  tus apps.
 > Mete bucanero / apollo
 > Activa PS3
 
-> Vuelve al paso 1.2
+> Reinicia dos veces
 
 
 
