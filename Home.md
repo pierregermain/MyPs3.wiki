@@ -30,12 +30,23 @@ https://github.com/aldostools/webMAN-MOD/releases
 
 Select + Start te da la IP
 
-Mete por ftp a /dev_hdd0/packages/  tus apps.
+Mete por ftp a `/dev_hdd0/packages/`  tus apps.
+
+#### 4.1 apollo
 
 > Mete bucanero / apollo
 > Activa PS3
 
 > Reinicia dos veces
+
+#### 4.2 meter programas con pkg / rap
+
+- Mete el pkg en `/dev_hdd0/packages`
+- Mete en /exdata de tu usb fat32 mbr el rap file (.rap minuscula)
+- Arranca la consola con el pendrive contectado. Debe ser USB 2.0 (No uses 3.0 ... si eso usa un cable antiguo alargador para conectar tu usb a la consola).
+- Al instalar el pkg cogerá automaticamente el rap file del usb
+
+---
 
 ```
 /dev_hdd0/packages/    ----> Aca metes el pkg
