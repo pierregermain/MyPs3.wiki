@@ -38,10 +38,15 @@ Mete por ftp a /dev_hdd0/packages/  tus apps.
 > Reinicia dos veces
 
 ```
-/dev_hdd0/home/000000XX/exdata/ (*.rif)
-USB licenses	/dev_usb00x/exdata/ (*.rap)
+/dev_hdd0/packages/    ----> Aca metes el pkg
+/dev_hdd0/home/000000XX/exdata/ (*.rif) ---> Ahi se genera al importar el rap
+USB licenses	/dev_usb00x/exdata/ (*.rap) ----> Aca metes el rap file
 ```
 
+Import/Export Licenses
+Allows you to export all the .rif licenses from the console's hard drive as RAP files.
+
+On the contrary, you can also import RAP licenses from the USB drive to be signed as .rif licenses if the console is activated.
 
 
 
