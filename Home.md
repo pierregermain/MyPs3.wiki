@@ -59,7 +59,7 @@ Allows you to export all the .rif licenses from the console's hard drive as RAP 
 
 On the contrary, you can also import RAP licenses from the USB drive to be signed as .rif licenses if the console is activated.
 
-#### Meter ISO's
+#### 4.3 Meter ISO's
 
 Put ISO inside
 ```
