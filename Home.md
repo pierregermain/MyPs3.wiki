@@ -63,5 +63,7 @@ On the contrary, you can also import RAP licenses from the USB drive to be signe
 
 Put ISO inside
 ```
-/dev_hdd0/PS3ISO
+/dev_hdd0/PS3ISO/my-program.iso
+/dev_hdd0/PS3ISO/my-program.key
 ```
+--> launch the program with Webman, 
