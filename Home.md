@@ -73,6 +73,5 @@ For filename format use the ones you would use if you were to download the key f
 1. Put ISO inside
 ```
 /dev_hdd0/PS3ISO/my-program.iso
-/dev_hdd0/PS3ISO/my-program.key
 ```
 --> launch the program with Webman, 
