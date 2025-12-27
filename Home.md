@@ -61,7 +61,15 @@ On the contrary, you can also import RAP licenses from the USB drive to be signe
 
 #### 4.3 Meter ISO's
 
-Put ISO inside
+0. Sometimes you need to decrypt
+
+PS3Dec Simple GUI
+
+- put iso inside the iso folder
+- put key inside the keys folder
+- run the exe
+
+1. Put ISO inside
 ```
 /dev_hdd0/PS3ISO/my-program.iso
 /dev_hdd0/PS3ISO/my-program.key
