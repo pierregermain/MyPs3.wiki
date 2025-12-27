@@ -65,6 +65,7 @@ On the contrary, you can also import RAP licenses from the USB drive to be signe
 
 PS3Dec Simple GUI
 
+For filename format use the ones you would use if you were to download the key from redump.org(For example: Skate 2 (Europe) (En,Fr,De,Es,It,Nl)
 - put iso inside the iso folder
 - put key inside the keys folder
 - run the exe
