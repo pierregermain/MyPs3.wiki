@@ -67,7 +67,7 @@ PS3Dec Simple GUI
 
 For filename format use the ones you would use if you were to download the key from [redump]http://redump.org/discs/system/ps3/region/Am/letter/t/. For example: Title 2 (USA) (En,Fr)
 - put iso inside the iso folder
-- put key inside the keys folder
+- put key (extension .dkey) inside the keys folder
 - run the exe
 
 1. Put ISO inside
