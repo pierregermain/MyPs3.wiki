@@ -7,7 +7,7 @@ https://www.psx-place.com/threads/tutorial-ps3hen-the-great-ps3-hen-all-in-one-g
 
 ## 1. Hen Prep
 
-#### About recovery mode
+#### About recovery mode (Solo necesario en la super slim)
 
 To update a PS3 in recovery mode, 
 1. turn off the console, then press and hold the power button until you hear a beep
