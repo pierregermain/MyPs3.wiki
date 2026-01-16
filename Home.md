@@ -37,7 +37,7 @@ Por ejemplo WebMAN es el mas versatil
 
 https://github.com/aldostools/webMAN-MOD/releases
 
-## 4. Meter programas
+## 4. Apollo
 
 Select + Start te da la IP
 
@@ -50,7 +50,12 @@ Mete por ftp a `/dev_hdd0/packages/`  tus apps.
 
 > Reinicia dos veces
 
-#### 4.2 meter programas con pkg / rap
+## 5. Meter programas
+
+Select + Start te da la IP
+
+
+#### 5.1 meter programas con pkg / rap
 
 - Mete el pkg en `/dev_hdd0/packages`
 - Mete en /exdata de tu usb fat32 mbr el rap file (.rap minuscula)
@@ -70,7 +75,7 @@ Allows you to export all the .rif licenses from the console's hard drive as RAP 
 
 On the contrary, you can also import RAP licenses from the USB drive to be signed as .rif licenses if the console is activated.
 
-#### 4.3 Meter ISO's
+#### 4.2 Meter ISO's
 
 0. Sometimes you need to decrypt
 
