@@ -29,9 +29,12 @@ Instalar HFW 4.92 desde Recover Mode
 
 ## 2. Install Hen
 
+ACTIVAR AUTO CIERRE de POPUPS
+
 La forma mas facil es online con navegador web de la ps3. pero no siempre funciona. esperar a que la web funcione Buscar método actual. Ejemplo: https://www.psx-place.com/threads/ps3hen-official-release-thread-homebrew-enabler-for-the-ps3.23955/
 
-ACTIVAR AUTO CIERRE
+En mi caso use http://ps3xploit.me/hen/installer
+
 
 ## 3. Habilitar tu mod 
 
