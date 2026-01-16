@@ -31,6 +31,9 @@ Instalar HFW 4.92 desde Recover Mode
 
 La forma mas facil es online. Buscar método actual. Ejemplo: https://www.psx-place.com/threads/ps3hen-official-release-thread-homebrew-enabler-for-the-ps3.23955/
 
+En mi caso:
+https://ps3addict.github.io/alternate/
+
 ## 3. Habilitar tu mod 
 
 Por ejemplo WebMAN es el mas versatil
