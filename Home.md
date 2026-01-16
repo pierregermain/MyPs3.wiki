@@ -3,7 +3,18 @@
 Guide (pero no uses los ficheros):
 https://www.psx-place.com/threads/tutorial-ps3hen-the-great-ps3-hen-all-in-one-guide.24369/
 
+
+
 ## 1. Hen Prep
+
+#### About recovery mode
+
+To update a PS3 in recovery mode, 
+1. turn off the console, then press and hold the power button until you hear a beep
+2. release, press and hold again until you hear another beep and the console turns off,
+3. then press and hold a third time until two quick beeps sound, release, 
+4. connect a wired controller and press the PS button, and select "[System Update] using a FAT32 USB drive with the PS3UPDAT.PUP file in a PS3/UPDATE folder for manual installation when online updates fail.
+
 
 #### 1.1 Instalar OFW 4.92:
 
