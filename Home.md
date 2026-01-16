@@ -42,19 +42,9 @@ Por ejemplo WebMAN es el mas versatil
 
 https://github.com/aldostools/webMAN-MOD/releases
 
-meter el pkg en USB /packages 
-apretar L1
+meter el pkg en USB. Usar instalador estandar. Una vez instalado el instalador apretar L1 para instalar Webman
 
-
-2. Copy 'webMAN_MOD_1.xx.xx_Installer.pkg' to the packages folder on your USB flash drive.
-3. Insert into right most USB port on Ps3
-4. Navigate to 'Game/Package Manager/Install Package Files/Package Directory'
-5. Select 'webMAN_MOD_1.xx.xx_Installer.pkg' and install
-6. Once complete you will have a new icon for webMAN MOD installer.
-7. Hold down 'L1' and select the installer.
-8. Keep 'L1' held until the console reboots.
-9. WebMAN Mod is now installed.
-10. Enabling HEN will now enable webMAN MOD as well.
+**La Wiki tiene mucha info util!**
 
 ## 4. Apollo
 
