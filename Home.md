@@ -7,7 +7,7 @@ https://www.psx-place.com/threads/tutorial-ps3hen-the-great-ps3-hen-all-in-one-g
 
 ## 1. Hen Prep
 
-#### About entering recovery mode (Solo necesario en la super slim)
+#### About entering recovery mode
 
 1. Insert USB into your Ps3
 2. From a powered off state, press and hold the power button on your Ps3.
