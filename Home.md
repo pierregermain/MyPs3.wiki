@@ -29,10 +29,11 @@ Instalar HFW 4.92 desde Recover Mode
 
 ## 2. Install Hen
 
-La forma mas facil es online. Buscar método actual. Ejemplo: https://www.psx-place.com/threads/ps3hen-official-release-thread-homebrew-enabler-for-the-ps3.23955/
+La forma mas facil es online pero no siempre funciona. Buscar método actual. Ejemplo: https://www.psx-place.com/threads/ps3hen-official-release-thread-homebrew-enabler-for-the-ps3.23955/
 
 En mi caso:
-https://ps3addict.github.io/alternate/
+(no funcionó) https://ps3addict.github.io/alternate/
+() http://ps3xploit.me/hen/enabler/usb/
 
 ## 3. Habilitar tu mod 
 
