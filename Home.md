@@ -42,6 +42,7 @@ Por ejemplo WebMAN es el mas versatil
 
 https://github.com/aldostools/webMAN-MOD/releases
 
+meter el pkg en USB /packages
 ## 4. Apollo
 
 Select + Start te da la IP
