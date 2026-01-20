@@ -67,6 +67,10 @@ Select + Start te da la IP
 #### 5.1 meter programas con pkg / rap
 
 - Mete el pkg en `/dev_hdd0/packages`
+- Mete el rap en `/dev_hdd0/exdata`
+- Reinicia
+
+Si no funciona:
 - Mete en /exdata de tu usb fat32 mbr el rap file (.rap minuscula)
 - Arranca la consola con el pendrive contectado. Debe ser USB 2.0 (No uses 3.0 ... si eso usa un cable antiguo alargador para conectar tu usb a la consola).
 - Al instalar el pkg cogerá automaticamente el rap file del usb
