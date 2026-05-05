@@ -104,3 +104,27 @@ For filename format use the ones you would use if you were to download the key f
 /dev_hdd0/PS3ISO/my-program.iso
 ```
 --> launch the program with Webman, 
+
+
+# Play PS2 games
+
+1. put the iso inside your ps3 inside PS2ISO folder.
+
+2. open apollo tool > user tools > ps2 encrypt from hdd
+It will encrypt the iso into .BIN.ENC
+
+3. Exit Apollo.
+
+4. go into Webman and refesh the XMB and Games. 
+
+5. Restart the console.
+
+6. Now, once your console is restarted, enable HEN and go to webMAN. There should be a folder called PS2 which holds your game. Tap on it and you should get a message in the top right corner saying your BIN.ENC file has been loaded. Then you'll see the **TODO: INSTALL ps2 classics placeholder** logo pop up. Don't worry just click it. AND BOOM. You're now playing !!!!
+
+FOR THOSE EXPERIENCING MEMORY CARD ISSUES, OR GAME ERRORS READ ON:
+
+If you run into a memory card issue where the game isn't being detected, watch this short guide. It saved my ass: https://m.youtube.com/watch?si=eF62qxhMpBmSK8lK&v=TUYYD16Nh2U&feature=youtu.be
+
+If you are experiencing a glitch in your PS2 game, go to this website: https://ps3.aldostools.org/ps2config.html
+
+You'll see an option near the top that says CFW/HEN, click HEN. You are now seeing a list of encyrpted configs for HEN users. Search your game, and download the corresponding config file. Its a small download so don't worry. Rename it to the corresponding game you wanna patch. For example if your game is named "God.BIN.ENC" in the PS2ISO folder, then you'll need to rename it to "God.BIN.ENC.CONFIG". NOTE: This may not fix all glitches or bugs.
