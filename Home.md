@@ -108,6 +108,8 @@ For filename format use the ones you would use if you were to download the key f
 
 # Play PS2 games
 
+0. Install PS2-Classics-Placeholder-r3-HEN.pkg
+
 1. put the iso inside your ps3 inside PS2ISO folder.
 
 2. open apollo tool > user tools > ps2 encrypt from hdd
